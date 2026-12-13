@@ -1,0 +1,4 @@
+CustomerID,Churn_Prediction,Churn_Probability
+500001,Not Churn,0.3086
+500002,Churn,1.0
+500003,Not Churn,0.0098

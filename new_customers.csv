@@ -1,0 +1,4 @@
+CustomerID,Age,Gender,Tenure,Usage Frequency,Support Calls,Payment Delay,Subscription Type,Contract Length,Total Spend,Last Interaction
+500001,28,Female,12,15,2,5,Standard,Annual,500,10
+500002,45,Male,36,8,8,25,Basic,Monthly,1200,25
+500003,35,Female,24,20,1,2,Premium,Annual,900,5
